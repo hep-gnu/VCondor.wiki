@@ -2,7 +2,7 @@ The goal of IHEPCloud is to build a dynamic virtual resource pool to support dif
 
 We designed and implemented a Virtual computing resource Pool Manager - VPManger to build virtual computing environment. VPManager is composed of different components, VM Pool, VM Quota, Virtual Job manger, VM node manager and Accounting system. VM Pool manages one or more Openstack deployments, which hides the detailed information of openstack from upper applications. VM Pool makes it possible to deploy multiple and different versions of openstack. VM Quota checks the information of VM Pool and requirements of different applications to allocate or reserve resources. Virtual job manager including VPBS and VCondor checks the status of different queue and get the available VM number and create new VMs or destroy existing VMs. VM node manager checks and controls all the VM run environment such network status, affiliated job queue by an agent running in the virtual machine. Accounting system keeps all the usage information of each virtual machine and generates bills to user. 
 
-![Figure 1  VPManager architecture](http://note.youdao.com/noteshare?id=6b625bab1bf07b512dc88738e7544857)
+![Figure 1  VPManager architecture](http://note.youdao.com/yws/public/resource/6b625bab1bf07b512dc88738e7544857/xmlnote/86D299C970974D1488FA2581C145FB70/9788)
 
 Figure 1  VPManager architecture
 
